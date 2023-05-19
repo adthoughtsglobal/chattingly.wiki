@@ -2,7 +2,7 @@
 Chattingly is a progressive web application that is able to send and recive text or other media through a web technology known as a websocket. This let's Chattingly's users send messages with no or extremely low delay.
 
 # Contents
-1. Sending a text message in a group in chattingly
+1. [Sending a text message in a group in chattingly](https://github.com/adthoughtsglobal/chattingly/wiki/Sending-a-text-message)
 2. making a new group and sharing it in chattingly
 3. customizing the chattingly user interface
 4. self-assigning a username and about me
