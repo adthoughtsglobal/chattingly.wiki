@@ -3,7 +3,7 @@ Chattingly is a progressive web application that is able to send and recive text
 
 # Contents
 1. [Sending a text message in a group in chattingly](https://github.com/adthoughtsglobal/chattingly/wiki/Sending-a-text-message)
-2. making a new group and sharing it in chattingly
+2. [making a new group and sharing it in chattingly](https://github.com/adthoughtsglobal/chattingly/wiki/making-a-new-group)
 3. customizing the chattingly user interface
 4. self-assigning a username and about me
 5. Using chattingly to send images
